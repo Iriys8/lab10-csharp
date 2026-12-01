@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Cards>
+  <Card number="BC558167" owner="123" balance="50,00" totalSpent="1000,00" registrationDate="2026-11-30T20:10:38.9049714+03:00">
+    <Transaction date="2026-11-30T20:11:13.6844972+03:00" type="Начисление" amount="50,00" balanceAfter="50,00" />
+  </Card>
+</Cards>

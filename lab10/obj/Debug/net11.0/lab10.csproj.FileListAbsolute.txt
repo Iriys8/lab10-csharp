@@ -1,0 +1,16 @@
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.exe
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.deps.json
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.runtimeconfig.json
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.runtimeconfig.dev.json
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.dll
+C:\Users\wyvern\Desktop\lab10\lab10\bin\Debug\net11.0\lab10.pdb
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.AssemblyInfoInputs.cache
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.AssemblyInfo.cs
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.csproj.CoreCompileInputs.cache
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.dll
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\refint\lab10.dll
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.pdb
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.genruntimeconfig.cache
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\ref\lab10.dll
+C:\Users\wyvern\Desktop\lab10\lab10\obj\Debug\net11.0\lab10.csproj.Up2Date
